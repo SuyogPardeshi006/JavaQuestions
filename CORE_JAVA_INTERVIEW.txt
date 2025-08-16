@@ -1,0 +1,71 @@
+ Basic Java Concepts
+1)What is Java? Why is it platform independent?
+2)What are the features of Java?
+3)What is the difference between JDK, JRE, and JVM?
+4)Explain the Java program execution flow.
+5)What is the difference between a compiled language and an interpreted language?
+6)What are the different data types in Java?
+7)What is type casting? Explain implicit and explicit casting.
+8)What is the difference between == and .equals() method?
+9)What is a variable? What are the types of variables in Java?
+10)What is the difference between local, instance, and static variables?
+
+
+ Control Statements & Loops
+11)What is the difference between if-else and switch statement?
+12)What is the difference between while and do-while loop?
+13)When do you use break and continue statements?
+14)What is a for-each loop and when is it used?
+
+
+ Object-Oriented Programming (OOP)
+15)What are the four principles of OOP?
+16)What is a class and an object?
+17)What is constructor? Types of constructors?
+18)What is constructor overloading?
+19)What is method overloading and method overriding?
+20)What is inheritance? Explain with an example.
+21)What is the difference between super and this keyword?
+22)What is the use of final keyword?
+23)What is polymorphism? Give real-life example.
+24)What is abstraction? How is it achieved in Java?
+25)What is encapsulation and how is it implemented?
+
+ Access Modifiers & Keywords
+26)Explain different access modifiers in Java.
+27)What is the difference between static and non-static members?
+28)What is the use of final, static, and abstract keywords?
+
+Arrays and Strings
+29)What is an array in Java? How is it declared and initialized?
+30)What is the difference between String, StringBuilder, and StringBuffer?
+31)Is String mutable or immutable? Why?
+32)How to compare two strings in Java?
+
+ Exception Handling
+33)What is exception handling in Java?
+34)What is the difference between checked and unchecked exceptions?
+35)What are try, catch, finally, throw, and throws?
+36)What is the purpose of the finally block?
+
+Packages and Imports
+37)What is a package in Java?
+38)What is the difference between import java.util.* and import java.util.ArrayList?
+
+Multithreading Basics
+39)What is a thread?
+40)What is the difference between Runnable and Thread class?
+41)How do you create a thread in Java?
+
+ File Handling (Basics)
+42)How can you read and write to a file in Java?
+43)What are the classes used in Java for file handling?
+
+ Miscellaneous
+44)What is garbage collection in Java?
+45)What is the use of the this keyword?
+46)What is autoboxing and unboxing in Java?
+47)What is the default value of different data types in Java?
+48)What is the difference between ArrayList and LinkedList?
+49)What is the use of instanceof keyword?
+50)What is a wrapper class in Java?

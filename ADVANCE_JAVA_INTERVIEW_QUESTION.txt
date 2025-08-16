@@ -1,0 +1,105 @@
+Web Application & Servlet Basics
+What is a web application?
+
+What is the difference between a web application and a desktop application?
+
+What is a servlet?
+
+Why are servlets used in Java web development?
+
+What is the difference between GET and POST methods?
+
+What is the default method if no method is specified in a servlet form?
+
+What are the stages of the servlet life cycle?
+
+What is the use of init() method in servlet?
+
+What is the role of service() method?
+
+When and how is the destroy() method used in servlet?
+
+✅ Servlet Programming
+How do you configure a servlet in web.xml?
+
+What is the purpose of @WebServlet annotation?
+
+What is HttpServletRequest and HttpServletResponse?
+
+How to fetch form data from an HTML page in a servlet?
+
+What is the use of request.getParameter() method?
+
+How can we convert request parameters to integer values?
+
+What is the role of PrintWriter in servlet?
+
+How can we display dynamic content from servlet to the browser?
+
+How to redirect from one servlet to another using RequestDispatcher?
+
+What is the difference between forward() and sendRedirect()?
+
+✅ Session Management & Cookies
+What is session management in a web application?
+
+How to create a session in servlet?
+
+What is the purpose of HttpSession?
+
+How can you store and retrieve data using session?
+
+What is a cookie in Java?
+
+How to create and add a cookie to response in servlet?
+
+How can we retrieve cookies from request?
+
+What is the difference between session and cookie?
+
+✅ JSP (JavaServer Pages)
+What is JSP?
+
+What are the advantages of JSP over servlet?
+
+What are the different types of JSP tags?
+
+What are directive tags in JSP?
+
+What is the use of scriptlet in JSP?
+
+How to use expressions and declarations in JSP?
+
+How to apply if-else or loops in JSP?
+
+Can we call a Java method inside JSP? How?
+
+How to connect a JSP page to a servlet?
+
+How to include static or dynamic content in a JSP page?
+
+✅ JSTL (JSP Standard Tag Library)
+What is JSTL?
+
+What are the core tags in JSTL?
+
+How do you loop over a collection using JSTL?
+
+What is the use of <fmt:formatDate> tag?
+
+What are JSTL function tags?
+
+How to use string functions in JSTL?
+
+✅ JDBC (Java Database Connectivity)
+What is JDBC?
+
+What are the steps to connect to a database using JDBC?
+
+How to insert data into a MySQL table using JDBC?
+
+How to retrieve and display data from a database using JDBC?
+
+What is the role of Connection, Statement, and ResultSet in JDBC?
+
+How to close database resources properly in JDBC?

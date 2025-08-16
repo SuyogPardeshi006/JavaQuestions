@@ -1,0 +1,83 @@
+  Basic Concepts (Data, DBMS, SQL)
+1)What is data? Give real-life examples.
+2)What is a database? Why do we need a database?
+3)What is DBMS? List some examples of DBMS.
+4)What are the functions of DBMS?
+5)What is RDBMS? How is it different from DBMS?
+6)What is SQL? Why is it used?
+7)What are the different types of SQL commands?
+8)What are tables and fields in a database?
+9)What is a primary key? Why is it important?
+10)What is the difference between char and varchar?
+
+ ACID Properties & Characteristics of DBMS
+11)What are the ACID properties in DBMS?
+12)Explain Atomicity with an example.
+13)Explain Consistency with an example.
+14)Explain Isolation in transactions.
+15)What is Durability?
+
+MySQL & Workbench
+16)What is MySQL? Is it a RDBMS or DBMS?
+17)How do you install MySQL Workbench?
+18)How do you create a database in MySQL?
+19)How do you create a table in MySQL?
+20)What is the syntax of CREATE TABLE with constraints?
+
+D. SQL Queries – DML Commands
+21)Write an INSERT query to add a student record.
+22)Write a SELECT query to fetch all data from a table.
+23)How do you filter records using WHERE clause?
+24)Write a query using AND and OR together.
+25)Write a query using NOT operator.
+
+E. SQL Operators and Clauses
+26)Write a query using BETWEEN to get age between 18 and 25.
+27)Write a query using LIKE with % to find names starting with 'A'.
+28)Write a query using _ wildcard to match exactly one character.
+29)What is the use of IN clause in SQL?
+30)How is NOT IN different from !=?
+
+🧮 F. SQL Functions – Aggregate, Character, Date, Time
+What are aggregate functions in SQL? List five.
+
+Write a query to calculate average salary.
+
+What does COUNT(*) return?
+
+What is the use of UPPER() and LOWER() functions?
+
+What is the use of TRIM() and LENGTH()?
+
+Write a query using SYSDATE() and NOW().
+
+What is the difference between MONTH() and MONTHNAME()?
+
+How do you get the current year using SQL?
+
+What does DATEDIFF() return?
+
+How to extract hours, minutes, and seconds from time?
+
+🛠️ G. Alter Table Queries
+How do you add a new column to an existing table?
+
+How do you delete a column from a table?
+
+How do you rename a column in MySQL?
+
+How do you change the data type of a column?
+
+🔐 H. Constraints in SQL
+What is a Primary Key and how is it defined?
+
+What is a Foreign Key? Give example.
+
+What is the CHECK constraint?
+
+How is NOT NULL different from NULL?
+
+What is the use of the DEFAULT constraint?
+
+🔄 I. Advanced SQL – Subqueries, Joins, Procedures
+What is the difference between a Subquery and a Join?

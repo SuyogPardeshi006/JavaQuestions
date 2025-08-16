@@ -1,0 +1,64 @@
+Java Frameworks (General)
+What is a framework in Java?
+
+Why do we use frameworks in Java development?
+
+Name some commonly used Java frameworks.
+
+What are the advantages of using frameworks over plain Java code?
+
+What is the difference between a library and a framework?
+
+What is the difference between Hibernate and JDBC?
+
+✅ Hibernate Introduction
+What is Hibernate?
+
+What are the key features of Hibernate?
+
+What are the advantages of using Hibernate?
+
+What is ORM (Object Relational Mapping)?
+
+How does Hibernate simplify database interaction?
+
+What are the main components of Hibernate architecture?
+
+What is hibernate.cfg.xml file?
+
+What is the use of SessionFactory and Session in Hibernate?
+
+✅ Hibernate Basics / First Program
+What are the steps to create a basic Hibernate application?
+
+How to configure database connection in Hibernate?
+
+What are persistent, transient, and detached states in Hibernate?
+
+How to save an object to the database using Hibernate?
+
+✅ Hibernate CRUD Operations
+How to perform insert operation in Hibernate?
+
+How to update a record using Hibernate?
+
+How to delete a record using Hibernate?
+
+How to fetch data from a table using Hibernate?
+
+✅ Hibernate Relationships / Mappings
+What is mapping in Hibernate?
+
+What is one-to-one mapping in Hibernate?
+
+Give an example of one-to-one mapping with annotations.
+
+What is one-to-many mapping in Hibernate?
+
+How to perform one-to-many mapping using annotations?
+
+What is many-to-many mapping in Hibernate?
+
+What annotations are used for many-to-many mapping?
+
+How is the relationship managed in Hibernate using mappedBy and JoinTable?
